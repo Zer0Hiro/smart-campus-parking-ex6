@@ -1,0 +1,9 @@
+target/
+*.iml
+.idea/*
+!.idea/runConfigurations/
+*.class
+*.log
+.DS_Store
+docs/ex6_submission.docx
+docs/*.pdf

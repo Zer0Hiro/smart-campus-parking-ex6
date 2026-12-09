@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="All Tests" type="JUnit" factoryName="JUnit">
+    <option name="PACKAGE_NAME" value="" />
+    <option name="TEST_OBJECT" value="package" />
+    <option name="TEST_SEARCH_SCOPE">
+      <value defaultName="wholeProject" />
+    </option>
+    <envs>
+      <env name="DB_URL" value="jdbc:mysql://localhost:3307/smart_campus_parking?serverTimezone=Asia/Jerusalem&amp;useSSL=false&amp;allowPublicKeyRetrieval=true" />
+      <env name="DB_USER" value="root" />
+      <env name="DB_PASSWORD" value="root" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
